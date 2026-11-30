@@ -3,7 +3,7 @@ import type { Dictionary } from "./fr";
 export const ar: Dictionary = {
   appName: "مصاريف العائلة",
   nav: {
-    dashboard: "لوحة القيادة",
+    dashboard: "الرئيسية",
     transactions: "المصاريف",
     add: "إضافة",
     categories: "الأصناف",

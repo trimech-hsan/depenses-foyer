@@ -21,11 +21,11 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   return (
     <div className="mx-auto flex min-h-dvh max-w-3xl flex-col">
       <header className="flex items-center justify-between gap-2 px-4 py-3">
-        <Link href="/" className="truncate text-lg font-bold">{household.name}</Link>
-        <div className="flex items-center gap-2">
+        <Link href="/" className="min-w-0 truncate text-lg font-bold">{household.name}</Link>
+        <div className="flex shrink-0 items-center gap-1.5">
           <Link href="/categories" className="btn-ghost">{t.nav.categories}</Link>
           <LanguageSwitch />
-          <form action={signOut}>
+          <form action={signOut} className="hidden sm:block">
             <button className="btn-ghost" type="submit">{t.nav.signOut}</button>
           </form>
         </div>
@@ -39,8 +39,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
                 href={l.href}
                 className={
                   l.primary
-                    ? "m-1.5 flex items-center justify-center rounded-full bg-accent py-2 text-sm font-semibold text-accent-contrast"
-                    : "flex items-center justify-center py-3.5 text-sm"
+                    ? "m-1.5 flex items-center justify-center whitespace-nowrap rounded-full bg-accent py-2 text-xs font-semibold text-accent-contrast sm:text-sm"
+                    : "flex items-center justify-center whitespace-nowrap py-3.5 text-xs sm:text-sm"
                 }
               >
                 {l.label}
