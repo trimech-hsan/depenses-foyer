@@ -1,13 +1,13 @@
 export const fr = {
   appName: "Dépenses du foyer",
   nav: {
-    dashboard: "Tableau de bord",
+    dashboard: "Accueil",
     transactions: "Dépenses",
     add: "Ajouter",
     categories: "Catégories",
     recurrences: "Récurrences",
     household: "Foyer",
-    signOut: "Se déconnecter",
+    signOut: "Déconnexion",
   },
   language: { label: "Langue", fr: "Français", ar: "العربية" },
   auth: {

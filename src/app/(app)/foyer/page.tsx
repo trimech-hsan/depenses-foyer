@@ -1,5 +1,5 @@
 import { headers } from "next/headers";
-import { addAccount, createInvitation, saveExchangeRate } from "@/app/actions";
+import { addAccount, createInvitation, saveExchangeRate, signOut } from "@/app/actions";
 import { SubmitButton } from "@/components/submit-button";
 import { format, getI18n } from "@/i18n";
 import { todayIso } from "@/lib/dates";
@@ -85,6 +85,11 @@ export default async function HouseholdPage({ searchParams }: { searchParams: Pr
           </ul>
         )}
       </section>
+
+      {/* Sur téléphone, la déconnexion n'est pas dans l'en-tête. */}
+      <form action={signOut} className="sm:hidden">
+        <button className="btn-ghost w-full" type="submit">{t.nav.signOut}</button>
+      </form>
     </div>
   );
 }
