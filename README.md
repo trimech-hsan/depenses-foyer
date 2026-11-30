@@ -27,6 +27,7 @@ Next.js 15 (App Router, TypeScript, Tailwind CSS 4) · Supabase (PostgreSQL avec
 4. Copier `.env.example` en `.env.local` et y mettre l'URL et la clé `anon` du projet (Settings > API).
 5. En local : `npm install` puis `npm run dev`, et ouvrir http://localhost:3000.
 6. En ligne : importer le dépôt sur [vercel.com](https://vercel.com), ajouter les deux variables d'environnement, déployer.
+7. Optionnel : après avoir créé le foyer sur le site, exécuter `supabase/seed/depenses-fixes.sql` dans le SQL Editor pour ajouter les dépenses fixes mensuelles (loyer, assurances, abonnements) comme récurrences.
 
 ## Commandes
 
